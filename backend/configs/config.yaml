@@ -1,0 +1,51 @@
+server:
+  port: "8080"
+  host: "0.0.0.0"
+  environment: "development"
+  read_timeout: 30
+  write_timeout: 30
+
+database:
+  host: "localhost"
+  port: 5432
+  user: "postgres"
+  password: "onevtwod"
+  dbname: "agora_db"
+  sslmode: "disable"
+
+jwt:
+  secret: "your-secret-key-change-in-production"
+  expiration_hours: 24
+  refresh_expiration_hours: 168
+
+cloud_storage:
+  provider: "s3" # or "cloudinary"
+  region: "us-east-1"
+  bucket: "shop-ai-uploads"
+  access_key: ""
+  secret_key: ""
+  endpoint: ""
+  base_url: ""
+
+blockchain:
+  bitcoin:
+    network: "testnet"
+    rpc_url: ""
+    rpc_user: ""
+    rpc_password: ""
+    confirmations: 1
+  ethereum:
+    network: "testnet"
+    rpc_url: ""
+    private_key: ""
+    confirmations: 12
+  usdt:
+    network: "testnet"
+    contract_address: ""
+    rpc_url: ""
+    confirmations: 12
+
+coingecko:
+  api_url: "https://api.coingecko.com/api/v3"
+  api_key: ""
+
